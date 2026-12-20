@@ -67,3 +67,4 @@ node_modules/
 tools/
 logs/
 .uv/
+*.sqlite
