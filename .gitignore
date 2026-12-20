@@ -1,40 +1,69 @@
-__pycache__/ 
-*.code
-*.idea 
-*local_env 
-*venv 
-*.venv 
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+pip-wheel-metadata/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Environment variables ----
 .env
-credentials/gdrive.json
+.env.local
+.env.*.local
 
-# binaries
-*.exe
-*.bin
-tools/
-secrets.dev.json
-
-# Local databases
-db.sqlite3
+# ---- Databases ----
+*.db
 *.sqlite3
 
-# Logs
-logs/
-*.log
+# ---- IDE / Editors ----
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
 
-# Media uploads
-media/
-
-# OS generated files
+# ---- OS files ----
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
+desktop.ini
 
-# Tooling
-.ruff_cache/
-.uv/
+# ---- Testing ----
+.coverage
+htmlcov/
 .pytest_cache/
 .mypy_cache/
+.ruff_cache/
+.tox/
+
+# ---- Terraform ----
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+
+# ---- Node (pre-commit, docs tooling) ----
+node_modules/
+
+# ---- Misc ----
+*.log
+*.bak
+*.tmp
+
+# ---- Dairy Hub API ----
+tools/
+logs/
+.uv/
