@@ -1,0 +1,7 @@
+{
+  "runtime": "python",
+  "working_dir": "application-source",
+  "start_command": ".venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000",
+  "port": 8000,
+  "domain": "dairy-hub-api.rceus.duckdns.org"
+}
